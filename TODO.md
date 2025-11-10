@@ -1,0 +1,4 @@
+- [x] Enhance resources/views/welcome.blade.php with midnight blue theme, gradients, icons, and improved styling
+- [x] Improve resources/views/cart.blade.php with midnight blue theme, better table styling, icons, and visual enhancements
+- [x] Upgrade resources/views/dashboard.blade.php with midnight blue theme, enhanced cards, navbar, and icons
+- [x] Test the changes by running the Laravel app locally
